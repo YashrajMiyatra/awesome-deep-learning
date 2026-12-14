@@ -537,11 +537,12 @@
 
 ### Frameworks
 
-1.  [Caffe](http://caffe.berkeleyvision.org/)  
-2.  [Torch7](http://torch.ch/)
-3.  [Theano](http://deeplearning.net/software/theano/)
-4.  [cuda-convnet](https://code.google.com/p/cuda-convnet2/)
-5.  [convetjs](https://github.com/karpathy/convnetjs)
+1.  [Caffe](http://caffe.berkeleyvision.org/)
+2.  [MicroTorch](https://github.com/YashrajMiyatra/microtorch) - Zero-dependency N-dimensional Tensor autograd engine & transformer primitives from scratch in pure Python. 
+3.  [Torch7](http://torch.ch/)
+4.  [Theano](http://deeplearning.net/software/theano/)
+5.  [cuda-convnet](https://code.google.com/p/cuda-convnet2/)
+6.  [convetjs](https://github.com/karpathy/convnetjs)
 5.  [Ccv](http://libccv.org/doc/doc-convnet/)
 6.  [NuPIC](http://numenta.org/nupic.html)
 7.  [DeepLearning4J](http://deeplearning4j.org/)
